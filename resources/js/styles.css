@@ -1,0 +1,27 @@
+html { overflow-y: auto; }
+body, .v-application { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+
+/* Titulares deportivos */
+.display, .font-display { font-family: 'Barlow Condensed', 'Inter', sans-serif; font-weight: 800; letter-spacing: .01em; text-transform: uppercase; line-height: 1; }
+.section-title { font-family: 'Barlow Condensed', 'Inter', sans-serif; font-weight: 800; text-transform: uppercase; font-size: 1.9rem; letter-spacing: .01em; line-height: 1.05; }
+
+.money { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.clickable { cursor: pointer; }
+.min-w-0 { min-width: 0; }
+.gap-1 { gap: 4px; } .gap-2 { gap: 8px; } .gap-3 { gap: 12px; } .gap-4 { gap: 16px; }
+
+/* Panel */
+.stat-label { font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; opacity: .65; font-weight: 600; }
+.stat-value { font-size: 1.6rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.page-header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 20px; }
+.page-header h1 { font-size: 1.5rem; font-weight: 700; margin-right: auto; }
+.chart-box { position: relative; height: 280px; }
+
+/* Tienda */
+.store-container { max-width: 1320px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+@media (min-width: 960px) { .store-container { padding-left: 24px; padding-right: 24px; } }
+.line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.hover-lift { transition: transform .18s ease, box-shadow .18s ease; }
+.hover-lift:hover { transform: translateY(-3px); box-shadow: 0 12px 28px -12px rgba(0, 0, 0, .25); }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
